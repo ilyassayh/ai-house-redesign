@@ -1,0 +1,52 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "make-admin": "node scripts/make-admin.mjs",
+    "list-users": "node scripts/list-users.mjs",
+    "test-db": "node scripts/test-db-connection.mjs",
+    "add-admin-column": "node scripts/add-admin-column.mjs",
+    "test": "pytest tests/ -v",
+    "test:coverage": "pytest tests/ -v --cov=. --cov-report=html",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.36.2",
+    "@google/genai": "^1.34.0",
+    "@google/generative-ai": "^0.24.1",
+    "@neondatabase/serverless": "^1.0.2",
+    "@paypal/react-paypal-js": "^8.9.2",
+    "@radix-ui/react-alert-dialog": "^1.1.15",
+    "@radix-ui/react-select": "^2.2.6",
+    "@radix-ui/react-slot": "^1.2.4",
+    "@supabase/supabase-js": "^2.87.3",
+    "axios": "^1.13.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "firebase": "^12.6.0",
+    "lucide-react": "^0.561.0",
+    "next": "16.0.10",
+    "react": "19.2.1",
+    "react-before-after-slider-component": "^1.1.8",
+    "react-dom": "19.2.1",
+    "replicate": "^0.33.0",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "drizzle-kit": "^0.31.8",
+    "tailwindcss": "^4",
+    "tw-animate-css": "^1.4.0"
+  }
+}
